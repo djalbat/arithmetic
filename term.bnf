@@ -1,12 +1,15 @@
 
 
-                       term  ::=  "-"<NO_WHITESPACE>argument (100) 
+        term  ::=  argument ( "÷" (-99)
+        
+                            | "×" (-99)
+                            
+                            | "+" (-98)
+                            
+                            | "-" (-98) ) ` argument
+                            
+                |  argument<NO_WHITESPACE>argument (-101)
+                                
+                |  "-"<NO_WHITESPACE>argument (102)
 
-                               |  argument ( "÷" (99)
-
-                                           | "×" (98)
-
-                                           | "+" (97)
-
-                                           | "-" (96) ) argument ;
-
+                ;
