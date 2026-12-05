@@ -1,6 +1,10 @@
 
 
-        term  ::=  argument ( "÷" (-99)
+        term  ::=  "-"<NO_WHITESPACE>argument (100)
+
+                |  argument<NO_WHITESPACE>argument (-101)
+                                
+                |  argument ( "÷" (-99)
         
                             | "×" (-99)
                             
@@ -8,9 +12,5 @@
                             
                             | "-" (-98) ) ` argument
                             
-                |  argument<NO_WHITESPACE>argument (-101)
-                                
-                |  "-"<NO_WHITESPACE>argument (102)
-
                 ;
 
