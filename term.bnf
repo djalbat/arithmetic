@@ -1,16 +1,15 @@
 
 
-        term  ::=  "-"<NO_WHITESPACE>argument (100)
+        term  ::=  "-"<NO_WHITESPACE>argument      - ARITHMETIC_UNARY_MINUS
 
-                |  argument<NO_WHITESPACE>argument (-101)
+                |  argument<NO_WHITESPACE>argument - ARITHMETIC_JUXTAPOSITION
                                 
-                |  argument ( "÷" (-99)
+                |  argument ( "÷" - ARITHMETIC_MULTIPLY_DIVIDE
         
-                            | "×" (-99)
+                            | "×" - ARITHMETIC_MULTIPLY_DIVIDE
                             
-                            | "+" (-98)
+                            | "+" - ARITHMETIC_ADD_SUBTRACT
                             
-                            | "-" (-98) ) ` argument
+                            | "-" - ARITHMETIC_ADD_SUBTRACT ) ` argument
                             
                 ;
-

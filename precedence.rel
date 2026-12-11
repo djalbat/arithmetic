@@ -1,0 +1,11 @@
+
+
+
+    -ARITHMETIC_JUXTAPOSITION > +ARITHMETIC_UNARY_MINUS
+
+                              > -ARITHMETIC_MULTIPLY_DIVIDE
+
+                              > -ARITHMETIC_ADD_SUBTRACT
+                          
+                              > LOGIC_NEGATION
+
